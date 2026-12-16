@@ -11,6 +11,8 @@ shasum -a 256 -c SHA256SUMS
 
 Expect OK for PersonalAI-Credit-Monitor-0.4.1-arm64.pkg. Stop on mismatch. The checksum detects file changes but does not verify publisher identity. Download only from the project release. The unsigned installer may be blocked by macOS.
 
+The published v0.4.1 checksum works in Downloads. Locally generated manifests from this version expect the PKG under `dist/`. See the [packaging finding](REVIEW.md).
+
 Quit any earlier copy. The user installation goes in ~/Applications and the system installation in /Applications. Choose one location to avoid duplicates. The system option can require a Mac administrator. Installation itself requires no ChatGPT credentials.
 
 ## Reading the numbers
@@ -23,7 +25,7 @@ Quit any earlier copy. The user installation goes in ~/Applications and the syst
 
 ## Controls and recovery
 
-Refresh defaults to 15 minutes. Choose manual or 5, 15, 30 or 60 minutes. After four successive failures polling pauses. Check connectivity and choose Refresh. Notifications run while the app is open. Zero disables a usage threshold. Rate thresholds use percentage points per hour.
+Refresh defaults to 15 minutes. In 0.4.1, Manual stops scheduled polling. Server notifications and account changes can still trigger updates. Choose manual or 5, 15, 30 or 60 minutes. After four successive failures polling pauses. Check connectivity and choose Refresh. Notifications run while the app is open. Zero disables a usage threshold. Rate thresholds use percentage points per hour.
 
 Use Account to sign out or switch. Your browser may remember an OpenAI session. If sign-in fails, cancel and retry with a new browser tab. Check Keychain availability. Never copy a CLI profile into the app. If the bundled component fails validation, restore a verified build.
 

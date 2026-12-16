@@ -6,6 +6,8 @@
 
 When I drive, a glance at the fuel gauge tells me whether I can reach my destination. I wanted the same reassurance while working with AI. This little Mac app helps me decide whether to start another task now or wait for my allowance to reset.
 
+[Independent review and known limitations](docs/REVIEW.md) · [Proposed roadmap and signing plan](docs/ROADMAP.md)
+
 ## Get started
 
 1. Open **Releases → v0.4.1** and download the arm64 PKG and SHA256SUMS. [Verify the download](docs/USER-GUIDE.md) before opening it.
