@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+<title>PersonalAI Credit Monitor</title>
+<background file="Logo.png" alignment="bottomleft" scaling="none"/>
+<background-darkAqua file="Logo.png" alignment="bottomleft" scaling="none"/>
+<welcome file="Welcome.html"/>
+<readme file="Privacy.html"/>
+<conclusion file="Finish.html"/>
+<options customize="never" hostArchitectures="arm64"/>
+<domains enable_localSystem="true" enable_currentUserHome="true" enable_anywhere="false"/>
+<volume-check><allowed-os-versions><os-version min="13.0"/></allowed-os-versions></volume-check>
+<choices-outline><line choice="monitor"/></choices-outline>
+<choice id="monitor" visible="false" title="Credit Monitor"><pkg-ref id="org.personalai.creditmonitor.standalone.pkg"/></choice>
+<pkg-ref id="org.personalai.creditmonitor.standalone.pkg" version="0.4.1" onConclusion="none">monitor.pkg</pkg-ref>
+</installer-gui-script>

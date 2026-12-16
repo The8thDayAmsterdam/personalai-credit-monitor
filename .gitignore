@@ -1,0 +1,17 @@
+build/
+dist/
+Evidence/
+.DS_Store
+*.log
+auth.json
+.env
+*.key
+*.pem
+
+Vendor/
+
+*.pkg
+*.p12
+*.mobileprovision
+.env.*
+SHA256SUMS
